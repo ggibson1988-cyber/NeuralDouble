@@ -1,0 +1,25 @@
+# ── Build artefacts ──────────────────────────────────────────────
+build/
+Builds/
+*.o
+*.a
+*.dylib
+*.so
+*.vst3
+
+# ── Projucer-generated library code (CMake build uses its own) ───
+JuceLibraryCode/
+
+# ── macOS metadata ───────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+*.dSYM/
+
+# ── Claude Code session data ─────────────────────────────────────
+.claude/
+
+# ── IDE / editor ─────────────────────────────────────────────────
+.vscode/
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/
